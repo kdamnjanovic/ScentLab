@@ -1,0 +1,9 @@
+THE SCENT LAB – UPUTSTVO
+1. Raspakujte ZIP i otvorite index.html dvoklikom. Sve stranice su povezane.
+2. Za dodavanje slika kopirajte fotografije u folder slike, npr. citrus.jpg.
+3. U dnevna.html pronađite <div class="fotografija">Fotografija parfema 1</div> i zamenite ga sa:
+<img class="fotografija" src="slike/citrus.jpg" alt="Citrus Bloom">
+Ponovite za ostale parfeme u obe kolekcije. Naziv i ekstenzija moraju odgovarati fajlu.
+4. Nazivi parfema, mirisne note i dnevna/večernja podela su primeri koje možete menjati. Kontakt podatke unesite u kontakt.html.
+5. Za QR kod na brošuri prvo objavite sajt na internetu, pa napravite QR kod za javnu adresu sajta. Lokalni index.html nije javna adresa.
+6. Korišćeni su samo HTML i CSS. Flexbox raspoređuje kartice i navigaciju, media query prilagođava izgled telefonu, object-fit čuva proporcije slika. Nema JavaScripta, biblioteka ni servera.
