@@ -31,3 +31,108 @@ h3 { font-size: 25px; }
 .kontakt { text-align: left; background: white; padding: 25px; margin-top: 25px; }
 footer { background: #302820; color: #fff7e9; padding: 25px; text-align: center; font-size: 14px; }
 @media (max-width: 600px) { h1 { font-size: 36px; } nav { gap: 12px; } .hero { padding: 60px 20px; } .logo { font-size: 24px; } }
+
+
+/* Vecernja kolekcija */
+
+.parfemi-vecernji .parfem {
+    flex: 0 0 calc((100% - 48px) / 3);
+    min-width: 0;
+    padding: 0;
+}
+
+.parfemi-vecernji .fotografija {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.parfemi-vecernji h3 {
+    margin: 24px 15px 18px;
+}
+
+.parfemi-vecernji p {
+    margin: 12px 20px;
+    line-height: 1.7;
+}
+
+.parfemi-vecernji p:nth-of-type(n+2) {
+    text-align: left;
+}
+
+.parfemi-vecernji p:nth-of-type(2) {
+    border-top: 1px solid #e3d9ca;
+    padding-top: 15px;
+}
+
+.parfemi-vecernji p:last-child {
+    margin-bottom: 24px;
+}
+
+@media (max-width: 850px) {
+    .parfemi-vecernji .parfem {
+        flex: 0 0 calc(50% - 12px);
+    }
+}
+
+@media (max-width: 600px) {
+    .parfemi-vecernji .parfem {
+        flex: 0 0 100%;
+    }
+}
+/* Dnevna kolekcija */
+
+.parfemi-dnevni .parfem {
+    flex: 0 0 calc((100% - 48px) / 3);
+    min-width: 0;
+    padding: 0;
+}
+
+.parfemi-dnevni .fotografija {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.parfemi-dnevni h3 {
+    margin: 24px 15px 18px;
+}
+
+.parfemi-dnevni p {
+    margin: 12px 20px;
+    line-height: 1.7;
+}
+
+.parfemi-dnevni p:nth-of-type(n+2) {
+    text-align: left;
+}
+
+.parfemi-dnevni p:nth-of-type(2) {
+    border-top: 1px solid #e3d9ca;
+    padding-top: 15px;
+}
+
+.parfemi-dnevni p:last-child {
+    margin-bottom: 24px;
+}
+
+@media (max-width: 850px) {
+    .parfemi-dnevni .parfem {
+        flex: 0 0 calc(50% - 12px);
+    }
+}
+
+@media (max-width: 600px) {
+    .parfemi-dnevni .parfem {
+        flex: 0 0 100%;
+    }
+}
+
+.parfemi-dnevni .parfem:nth-child(4) .fotografija,
+.parfemi-dnevni .parfem:nth-child(5) .fotografija {
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+}
