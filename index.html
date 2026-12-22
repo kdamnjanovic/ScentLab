@@ -1,51 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr-Latn">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Početna | The Scent Lab</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Početna | The Scent Lab</title>
+  <meta name="description" content="The Scent Lab parfimerija. Otkrijte dnevne i večernje mirise, pogledajte kratki film i otkrijte svoj parfem u mirisnom kvizu.">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/sajt.js"></script>
 </head>
-
-<body>
-    <header><a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
-        <nav><a href="index.html" class="aktivna" aria-current="page">Početna</a><a href="o-nama.html">O nama</a><a
-                href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a
-                href="kontakt.html">Kontakt</a></nav>
-    </header>
-    <main>
-        <section class="hero">
-            <p class="oznaka">UMETNOST MIRISA</p>
-            <h1>Miris koji ostavlja trag.</h1>
-            <p>Dobro došli u The Scent Lab, parfimeriju u kojoj otkrivate mirise za svaki trenutak i raspoloženje.</p><a
-                class="dugme" href="#kolekcije">Istražite kolekcije</a>
-        </section>
-        <section id="kolekcije" class="sekcija">
-            <p class="oznaka">NAŠ IZBOR</p>
-            <h2>Dve kolekcije, bezbroj trenutaka</h2>
-            <div class="kolekcije">
-                <article class="dnevna">
-                    <h3>Dnevna kolekcija</h3>
-                    <p>Lagani, sveži i nežni mirisi za svaki dan.</p><a class="dugme" href="dnevna.html">Pogledajte
-                        kolekciju</a>
-                </article>
-                <article class="vecernja">
-                    <h3>Večernja kolekcija</h3>
-                    <p>Topli, intenzivni i upečatljivi mirisi.</p><a class="dugme" href="vecernja.html">Pogledajte
-                        kolekciju</a>
-                </article>
-            </div>
-        </section>
-        <section class="sekcija">
-            <h2>Pronađite svoj prepoznatljiv miris</h2>
-            <p>Verujemo da parfem nije samo detalj, već izraz ličnosti.</p><a href="o-nama.html">Saznajte više o
-                nama</a>
-        </section>
-    </main>
-    <footer>
-        <p>THE SCENT LAB · Svaki miris priča priču.</p><a href="kontakt.html">Kontakt</a>
-    </footer>
+<body class="strana-index">
+<a class="preskoci" href="#sadrzaj">Pređite na sadržaj</a>
+<header>
+  <div class="zaglavlje">
+    <button class="meni" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobilni"><svg class="ico i-menu" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h15"/></svg><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <nav class="levo" aria-label="Kolekcije i kviz">
+      <a href="index.html" aria-current="page">Početna</a>
+      <details class="izbor"><summary>Kolekcije <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><div><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a></div></details>
+      <a href="kviz.html">Mirisni kviz</a>
+    </nav>
+    <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+    <div class="desno">
+      <nav aria-label="Informacije"><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+      <button class="zvuk" aria-label="Muzika u pozadini" title="Uključi muziku" aria-pressed="false">
+        <span class="talas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Zvuk</span>
+      </button>
+    </div>
+  </div>
+  <nav id="mobilni" aria-label="Glavni meni" hidden><a href="index.html" aria-current="page">Početna</a><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+</header>
+<main id="sadrzaj">
+  <section class="hero" aria-labelledby="naslov">
+    <div class="prizor" aria-hidden="true">
+      <img class="dan" src="slike/dan.webp" alt="" fetchpriority="high">
+      <img class="noc" src="slike/noc.webp" alt="">
+      <canvas id="sjaj"></canvas>
+    </div>
+    <div class="uvod">
+      <p class="oznaka">Umetnost mirisa</p>
+      <h1 id="naslov">Miris koji<br><em>ostavlja trag.</em></h1>
+      <p class="opis">Otkrijte parfeme koji prate ritam vašeg dana, od prvog jutarnjeg svetla do ponoći.</p>
+      <div class="akcije"><a class="dugme" href="#kolekcije">Istražite kolekcije <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><button type="button" class="film" data-film><span class="okruglo"><svg class="ico i-play" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 20 12 7 20Z" fill="currentColor" stroke="none"/></svg></span>Pogledajte film</button></div>
+      <div class="vreme">
+        <button data-sat="0" aria-label="Prikaži dan"><svg class="ico i-sun" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2m0-15.6-2.2 2.2M6.4 17.6l-2.2 2.2"/></svg>Dan</button>
+        <input type="range" min="0" max="100" value="0" id="sat" aria-label="Prelaz iz dana u noć" aria-valuetext="Dan">
+        <button data-sat="100" aria-label="Prikaži noć">Noć<svg class="ico i-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14.6A9.6 9.6 0 0 1 9.4 3 9.6 9.6 0 1 0 21 14.6Z"/><path d="M17 2v6m-3-3h6"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="sekcija" id="kolekcije">
+    <div class="naslov-red"><span class="ukras"><svg class="ico i-star" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 0C13.2 9.4 14.6 10.8 24 12 14.6 13.2 13.2 14.6 12 24 10.8 14.6 9.4 13.2 0 12 9.4 10.8 10.8 9.4 12 0Z"/></svg></span><h2>Naše kolekcije</h2><span class="ukras"><svg class="ico i-star" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 0C13.2 9.4 14.6 10.8 24 12 14.6 13.2 13.2 14.6 12 24 10.8 14.6 9.4 13.2 0 12 9.4 10.8 10.8 9.4 12 0Z"/></svg></span></div>
+    <div class="kolekcije">
+      <a class="kolekcija dnevna" href="dnevna.html">
+        <img src="slike/ruza.webp" loading="lazy" alt="">
+        <div><svg class="ico i-sun" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2m0-15.6-2.2 2.2M6.4 17.6l-2.2 2.2"/></svg><h3>Dnevna<br><em>kolekcija</em></h3><p>Lagani, sveži i nežni mirisi za svaki dan.</p><span class="vise">Istražite <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="kolekcija vecernja" href="vecernja.html">
+        <img src="slike/somot.webp" loading="lazy" alt="">
+        <div><svg class="ico i-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14.6A9.6 9.6 0 0 1 9.4 3 9.6 9.6 0 1 0 21 14.6Z"/><path d="M17 2v6m-3-3h6"/></svg><h3>Večernja<br><em>kolekcija</em></h3><p>Topli, intenzivni i upečatljivi mirisi.</p><span class="vise">Istražite <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div>
+      </a>
+    </div>
+  </section>
+  <section class="poziv">
+    <div class="radovi" aria-hidden="true">
+      <img loading="lazy" src="slike/12-m.webp" alt="">
+      <img loading="lazy" src="slike/9-m.webp" alt="">
+      <img loading="lazy" src="slike/1-m.webp" alt="">
+    </div>
+    <div><p class="oznaka">Mirisni kviz</p><h2>Koji je parfem <em>za tebe?</em></h2>
+      <p>Odgovori na četiri kratka pitanja i otkrij koji od naših 12 parfema najbolje odgovara tvom ukusu.</p>
+      <a class="dugme" href="kviz.html">Pokreni kviz <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+  <nav aria-label="Dno strane"><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+  <p>Svaki miris priča priču.</p>
+</footer>
+<audio id="muzika" src="mediji/ritam.m4a" preload="none" loop></audio>
+<div id="poruka" role="status"></div>
+<dialog id="bioskop" aria-label="Film Od jutra do ponoći">
+  <div class="traka"><span>Od jutra do ponoći</span><button data-close aria-label="Zatvori film"><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <video controls playsinline preload="none" poster="slike/dan.webp" aria-label="Četiri parfema od jutra do ponoći, uz instrumentalnu muziku" aria-describedby="opis-filma">
+    <source src="mediji/od-jutra-do-ponoci.mp4" type="video/mp4">
+    <a href="mediji/od-jutra-do-ponoci.mp4">Preuzmite film</a>
+  </video>
+  <p class="sr" id="opis-filma">Ujutru se pojavljuje Citrus Bloom među cvetovima narandže, u podne Soft Petals na satenu, u sumrak Velvet Eclipse na somotu, a u ponoć Midnight Iris na mesečini. Film nema govor.</p>
+</dialog>
 </body>
-
 </html>

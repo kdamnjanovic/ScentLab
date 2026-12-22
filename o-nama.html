@@ -1,14 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr-Latn">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>O nama | The Scent Lab</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O nama | The Scent Lab</title>
+  <meta name="description" content="Upoznajte The Scent Lab i naše dve kolekcije.">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/sajt.js"></script>
 </head>
-<body>
-<header><a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a><nav><a href="index.html">Početna</a><a href="o-nama.html" class="aktivna" aria-current="page">O nama</a><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kontakt.html">Kontakt</a></nav></header>
-<main><section class="naslov"><p class="oznaka">NAŠA PRIČA</p><h1>O nama</h1></section><section class="sekcija uska"><h2>Mirisi sa karakterom</h2><p>The Scent Lab je koncept parfimerije posvećen ljubiteljima mirisa. Naša ideja je da izbor parfema učinimo jednostavnim i prijatnim.</p><h2>Naša ponuda</h2><p>Parfeme predstavljamo kroz dve tematske kolekcije: dnevnu i večernju. Svaka kolekcija donosi drugačije mirisne note i inspiraciju za izbor parfema.</p><a class="dugme" href="index.html#kolekcije">Istražite ponudu</a></section></main>
-<footer><p>THE SCENT LAB · Svaki miris priča priču.</p><a href="kontakt.html">Kontakt</a></footer>
+<body class="strana-o-nama">
+<a class="preskoci" href="#sadrzaj">Pređite na sadržaj</a>
+<header>
+  <div class="zaglavlje">
+    <button class="meni" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobilni"><svg class="ico i-menu" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h15"/></svg><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <nav class="levo" aria-label="Kolekcije i kviz">
+      <a href="index.html">Početna</a>
+      <details class="izbor"><summary>Kolekcije <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><div><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a></div></details>
+      <a href="kviz.html">Mirisni kviz</a>
+    </nav>
+    <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+    <div class="desno">
+      <nav aria-label="Informacije"><a href="o-nama.html" aria-current="page">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+      <button class="zvuk" aria-label="Muzika u pozadini" title="Uključi muziku" aria-pressed="false">
+        <span class="talas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Zvuk</span>
+      </button>
+    </div>
+  </div>
+  <nav id="mobilni" aria-label="Glavni meni" hidden><a href="index.html">Početna</a><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html" aria-current="page">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+</header>
+<main id="sadrzaj">
+  <section class="prica">
+    <div><p class="oznaka">Naša priča</p>
+      <h1>Mirisi sa <em>karakterom</em></h1>
+      <p>The Scent Lab je koncept parfimerije posvećen ljubiteljima mirisa. Naša ideja je da izbor parfema učinimo jednostavnim i prijatnim.</p>
+      <p>Parfeme predstavljamo kroz dve tematske kolekcije, dnevnu i večernju. Svaka kolekcija donosi drugačije mirisne note i inspiraciju za izbor parfema.</p>
+      <div class="akcije"><a href="index.html#kolekcije" class="dugme">Naša ponuda <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><button type="button" class="film" data-film><span class="okruglo"><svg class="ico i-play" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 20 12 7 20Z" fill="currentColor" stroke="none"/></svg></span>Pogledajte film</button></div>
+    </div>
+    <div class="dekor"><img src="slike/ruza.webp" alt="Ružičasta bočica parfema Soft Petals na satenu"></div>
+  </section>
+</main>
+<footer>
+  <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+  <nav aria-label="Dno strane"><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html" aria-current="page">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+  <p>Svaki miris priča priču.</p>
+</footer>
+<audio id="muzika" src="mediji/ritam.m4a" preload="none" loop></audio>
+<div id="poruka" role="status"></div>
+<dialog id="bioskop" aria-label="Film Od jutra do ponoći">
+  <div class="traka"><span>Od jutra do ponoći</span><button data-close aria-label="Zatvori film"><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <video controls playsinline preload="none" poster="slike/dan.webp" aria-label="Četiri parfema od jutra do ponoći, uz instrumentalnu muziku" aria-describedby="opis-filma">
+    <source src="mediji/od-jutra-do-ponoci.mp4" type="video/mp4">
+    <a href="mediji/od-jutra-do-ponoci.mp4">Preuzmite film</a>
+  </video>
+  <p class="sr" id="opis-filma">Ujutru se pojavljuje Citrus Bloom među cvetovima narandže, u podne Soft Petals na satenu, u sumrak Velvet Eclipse na somotu, a u ponoć Midnight Iris na mesečini. Film nema govor.</p>
+</dialog>
 </body>
 </html>

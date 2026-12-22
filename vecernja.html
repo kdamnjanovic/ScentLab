@@ -1,117 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr-Latn">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Večernja kolekcija | The Scent Lab</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Večernja kolekcija | The Scent Lab</title>
+  <meta name="description" content="Večernja kolekcija parfema The Scent Lab. Otkrijte svaku mirisnu notu i prelistajte galeriju.">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/sajt.js"></script>
 </head>
+<body class="strana-vecernja">
+<a class="preskoci" href="#sadrzaj">Pređite na sadržaj</a>
+<header>
+  <div class="zaglavlje">
+    <button class="meni" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobilni"><svg class="ico i-menu" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h15"/></svg><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <nav class="levo" aria-label="Kolekcije i kviz">
+      <a href="index.html">Početna</a>
+      <details class="izbor"><summary class="aktivno">Kolekcije <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><div><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html" aria-current="page">Večernja kolekcija</a></div></details>
+      <a href="kviz.html">Mirisni kviz</a>
+    </nav>
+    <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+    <div class="desno">
+      <nav aria-label="Informacije"><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+      <button class="zvuk" aria-label="Muzika u pozadini" title="Uključi muziku" aria-pressed="false">
+        <span class="talas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Zvuk</span>
+      </button>
+    </div>
+  </div>
+  <nav id="mobilni" aria-label="Glavni meni" hidden><a href="index.html">Početna</a><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html" aria-current="page">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+</header>
+<main id="sadrzaj">
+  <section class="naslov vecernja">
+    <p class="oznaka">The Scent Lab</p><h1>Večernja kolekcija</h1>
+    <p>Topli, intenzivni i upečatljivi mirisi.</p>
+  </section>
+  <section class="sekcija" aria-label="Parfemi">
+    <div class="parfemi">
+      <article id="midnight-iris" class="parfem" data-slika="1">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Midnight Iris">
+          <img src="slike/1-m.webp" srcset="slike/1-m.webp 540w, slike/1.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Midnight Iris" >
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Midnight Iris</h2>
+          <p>Puderasti iris i ljubičica daju mirisu nežan cvetni karakter, dok sandalovina i beli mošus ostavljaju mekan, topao trag.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — bergamot, list ljubičice</p>
+            <p><strong>Srednje note</strong> — puderasti iris, cvet ljubičice</p>
+            <p><strong>Bazne note</strong> — sandalovina, beli mošus</p>
+          </details>
+        </div>
+      </article>
+      <article id="velvet-eclipse" class="parfem" data-slika="3">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Velvet Eclipse">
+          <img src="slike/3-m.webp" srcset="slike/3-m.webp 540w, slike/3.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Velvet Eclipse" >
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Velvet Eclipse</h2>
+          <p>Tamna trešnja i crna ruža daju ovom mirisu bogat, blago sladak karakter. Vanila omekšava zemljani trag pačulija.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — tamna trešnja, crna ribizla</p>
+            <p><strong>Srednje note</strong> — crna ruža, šljiva</p>
+            <p><strong>Bazne note</strong> — vanila, pačuli, benzoin</p>
+          </details>
+        </div>
+      </article>
+      <article id="lunar-veil" class="parfem" data-slika="4">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Lunar Veil">
+          <img src="slike/4-m.webp" srcset="slike/4-m.webp 540w, slike/4.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Lunar Veil" >
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Lunar Veil</h2>
+          <p>Svež bergamot i vodeni akord prelaze u nežan miris jasmina i belog čaja. Beli mošus ostavlja čist, diskretan trag.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — bergamot, vodeni akord</p>
+            <p><strong>Srednje note</strong> — beli jasmin, beli čaj</p>
+            <p><strong>Bazne note</strong> — beli mošus, svetla kedrovina</p>
+          </details>
+        </div>
+      </article>
+      <article id="velvet-noir" class="parfem" data-slika="5">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Velvet Noir">
+          <img src="slike/5-m.webp" srcset="slike/5-m.webp 540w, slike/5.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Velvet Noir" loading="lazy">
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Velvet Noir</h2>
+          <p>Sočna crna trešnja otvara raskošan i zavodljiv miris, dok topla vanila i tonka ostavljaju baršunast, sladak trag.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — crna trešnja, gorki badem</p>
+            <p><strong>Srednje note</strong> — ruža, jasmin</p>
+            <p><strong>Bazne note</strong> — vanila, tonka, amber</p>
+          </details>
+        </div>
+      </article>
+      <article id="celestial" class="parfem" data-slika="6">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Celestial">
+          <img src="slike/6-m.webp" srcset="slike/6-m.webp 540w, slike/6.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Celestial" loading="lazy">
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Celestial</h2>
+          <p>Nežan miris noćnog jasmina spaja se sa prozračnim cvetnim notama. Beli mošus daje mirisu elegantnu i svilenu završnicu.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — bergamot, kruška</p>
+            <p><strong>Srednje note</strong> — noćni jasmin, magnolija</p>
+            <p><strong>Bazne note</strong> — beli mošus, sandalovina</p>
+          </details>
+        </div>
+      </article>
+      <article id="noir-ember" class="parfem" data-slika="2">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Noir Ember">
+          <img src="slike/2-m.webp" srcset="slike/2-m.webp 540w, slike/2.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Noir Ember" loading="lazy">
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Noir Ember</h2>
+          <p>Crni biber i kardamom otvaraju miris, a tamjan i dimljena kedrovina daju mu dubinu. Amber ostavlja toplu završnicu.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — crni biber, kardamom</p>
+            <p><strong>Srednje note</strong> — tamjan, dimljena kedrovina</p>
+            <p><strong>Bazne note</strong> — amber, vetiver, labdanum</p>
+          </details>
+        </div>
+      </article>
+      <article id="starlit" class="parfem" data-slika="7">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Starlit">
+          <img src="slike/7-m.webp" srcset="slike/7-m.webp 540w, slike/7.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Starlit" loading="lazy">
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Starlit</h2>
+          <p>Vanila orhideja donosi nežnu cvetnu slatkoću, dok beli mošus i kremasta sandalovina ostavljaju mekan i sofisticiran trag.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — kruška, bergamot</p>
+            <p><strong>Srednje note</strong> — vanila orhideja, beli božur</p>
+            <p><strong>Bazne note</strong> — beli mošus, sandalovina, vanila</p>
+          </details>
+        </div>
+      </article>
+    </div>
+    <a class="dugme" href="dnevna.html">Dnevna kolekcija <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+  </section>
+  <dialog id="galerija" aria-label="Galerija parfema">
+    <div class="traka"><span id="ime"></span><button data-close aria-label="Zatvori galeriju"><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+    <div class="prikaz"><img id="velika" alt=""></div>
+    <div class="strelice">
+      <button data-korak="-1" aria-label="Prethodni parfem"><svg class="ico i-back" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6 6-6-6 6-6"/></svg></button>
+      <span id="broj" aria-live="polite"></span>
+      <button data-korak="1" aria-label="Sledeći parfem"><svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+      <a class="vise" href="kviz.html">Uradi kviz <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </dialog>
+</main>
+<footer>
+  <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+  <nav aria-label="Dno strane"><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html" aria-current="page">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+  <p>Svaki miris priča priču.</p>
+</footer>
+<audio id="muzika" src="mediji/ritam.m4a" preload="none" loop></audio>
+<div id="poruka" role="status"></div>
 
-<body>
-    <header><a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
-        <nav><a href="index.html">Početna</a><a href="o-nama.html">O nama</a><a href="dnevna.html">Dnevna
-                kolekcija</a><a href="vecernja.html" class="aktivna" aria-current="page">Večernja kolekcija</a><a
-                href="kontakt.html">Kontakt</a></nav>
-    </header>
-    <main>
-        <section class="naslov vecernja">
-            <p class="oznaka">THE SCENT LAB</p>
-            <h1>Večernja kolekcija</h1>
-        </section>
-        <section class="sekcija">
-            <div class="parfemi parfemi-vecernji">
-
-            <article class="parfem">
-                <img class="fotografija" src="slike/1.png" alt="Midnight Iris">
-                <h3>Midnight Iris</h3>
-
-                <p>Puderasti iris i ljubičica daju mirisu nežan cvetni karakter,
-                    dok sandalovina i beli mošus ostavljaju mekan, topao trag.</p>
-
-                <p><strong>Gornje note</strong> — bergamot, list ljubičice</p>
-                <p><strong>Srednje note</strong> — puderasti iris, cvet ljubičice</p>
-                <p><strong>Bazne note</strong> — sandalovina, beli mošus</p>
-            </article>
-
-            <article class="parfem">
-                <img class="fotografija" src="slike/3.png" alt="Velvet Eclipse">
-                <h3>Velvet Eclipse</h3>
-
-                <p>Tamna trešnja i crna ruža daju ovom mirisu bogat, blago sladak
-                    karakter. Vanila omekšava zemljani trag pačulija.</p>
-
-                <p><strong>Gornje note</strong> — tamna trešnja, crna ribizla</p>
-                <p><strong>Srednje note</strong> — crna ruža, šljiva</p>
-                <p><strong>Bazne note</strong> — vanila, pačuli, benzoin</p>
-            </article>
-
-            <article class="parfem">
-                <img class="fotografija" src="slike/4.png" alt="Lunar Veil">
-                <h3>Lunar Veil</h3>
-
-                <p>Svež bergamot i vodeni akord prelaze u nežan miris jasmina
-                    i belog čaja. Beli mošus ostavlja čist, diskretan trag.</p>
-
-                <p><strong>Gornje note</strong> — bergamot, vodeni akord</p>
-                <p><strong>Srednje note</strong> — beli jasmin, beli čaj</p>
-                <p><strong>Bazne note</strong> — beli mošus, svetla kedrovina</p>
-            </article>
-
-            <article class="parfem">
-                <img class="fotografija" src="slike/5.png" alt="Velvet Noir">
-                <h3>Velvet Noir</h3>
-
-                <p>Sočna crna trešnja otvara raskošan i zavodljiv miris,
-                    dok topla vanila i tonka ostavljaju baršunast, sladak trag.</p>
-
-                <p><strong>Gornje note</strong> — crna trešnja, gorki badem</p>
-                <p><strong>Srednje note</strong> — ruža, jasmin</p>
-                <p><strong>Bazne note</strong> — vanila, tonka, amber</p>
-            </article>
-
-            <article class="parfem">
-                <img class="fotografija" src="slike/6.png" alt="Celestial">
-                <h3>Celestial</h3>
-
-                <p>Nežan miris noćnog jasmina spaja se sa prozračnim cvetnim
-                    notama. Beli mošus daje mirisu elegantnu i svilenu završnicu.</p>
-
-                <p><strong>Gornje note</strong> — bergamot, kruška</p>
-                <p><strong>Srednje note</strong> — noćni jasmin, magnolija</p>
-                <p><strong>Bazne note</strong> — beli mošus, sandalovina</p>
-            </article>
-
-            <article class="parfem">
-        <img class="fotografija" src="slike/2.png" alt="Noir Ember">
-        <h3>Noir Ember</h3>
-
-        <p>Crni biber i kardamom otvaraju miris, a tamjan i dimljena
-            kedrovina daju mu dubinu. Amber ostavlja toplu završnicu.</p>
-
-        <p><strong>Gornje note</strong> — crni biber, kardamom</p>
-        <p><strong>Srednje note</strong> — tamjan, dimljena kedrovina</p>
-        <p><strong>Bazne note</strong> — amber, vetiver, labdanum</p>
-    </article>
-
-    <article class="parfem">
-        <img class="fotografija" src="slike/7.png" alt="Starlit">
-        <h3>Starlit</h3>
-
-        <p>Vanila orhideja donosi nežnu cvetnu slatkoću, dok beli mošus
-            i kremasta sandalovina ostavljaju mekan i sofisticiran trag.</p>
-
-        <p><strong>Gornje note</strong> — kruška, bergamot</p>
-        <p><strong>Srednje note</strong> — vanila orhideja, beli božur</p>
-        <p><strong>Bazne note</strong> — beli mošus, sandalovina, vanila</p>
-    </article>
-
-</div>
-        </section>
-    </main>
-    <footer>
-        <p>THE SCENT LAB · Svaki miris priča priču.</p><a href="kontakt.html">Kontakt</a>
-    </footer>
 </body>
-
 </html>

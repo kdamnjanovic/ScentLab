@@ -1,101 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr-Latn">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dnevna kolekcija | The Scent Lab</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dnevna kolekcija | The Scent Lab</title>
+  <meta name="description" content="Dnevna kolekcija parfema The Scent Lab. Otkrijte svaku mirisnu notu i prelistajte galeriju.">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/sajt.js"></script>
 </head>
+<body class="strana-dnevna">
+<a class="preskoci" href="#sadrzaj">Pređite na sadržaj</a>
+<header>
+  <div class="zaglavlje">
+    <button class="meni" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobilni"><svg class="ico i-menu" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h15"/></svg><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <nav class="levo" aria-label="Kolekcije i kviz">
+      <a href="index.html">Početna</a>
+      <details class="izbor"><summary class="aktivno">Kolekcije <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><div><a href="dnevna.html" aria-current="page">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a></div></details>
+      <a href="kviz.html">Mirisni kviz</a>
+    </nav>
+    <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+    <div class="desno">
+      <nav aria-label="Informacije"><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+      <button class="zvuk" aria-label="Muzika u pozadini" title="Uključi muziku" aria-pressed="false">
+        <span class="talas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Zvuk</span>
+      </button>
+    </div>
+  </div>
+  <nav id="mobilni" aria-label="Glavni meni" hidden><a href="index.html">Početna</a><a href="dnevna.html" aria-current="page">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+</header>
+<main id="sadrzaj">
+  <section class="naslov dnevna">
+    <p class="oznaka">The Scent Lab</p><h1>Dnevna kolekcija</h1>
+    <p>Lagani, sveži i nežni mirisi za svaki dan.</p>
+  </section>
+  <section class="sekcija" aria-label="Parfemi">
+    <div class="parfemi">
+      <article id="citrus-bloom" class="parfem" data-slika="12">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Citrus Bloom">
+          <img src="slike/12-m.webp" srcset="slike/12-m.webp 540w, slike/12.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Citrus Bloom" >
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Citrus Bloom</h2>
+          <p>Osvežavajući spoj citrusnih nota i nežnog cveća pruža mirisu vedar, energičan i elegantan karakter, idealan za početak dana.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — bergamot, limun, mandarina</p>
+            <p><strong>Srednje note</strong> — cvet narandže, jasmin, neroli</p>
+            <p><strong>Bazne note</strong> — beli mošus, kedar, amber</p>
+          </details>
+        </div>
+      </article>
+      <article id="soft-petals" class="parfem" data-slika="9">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Soft Petals">
+          <img src="slike/9-m.webp" srcset="slike/9-m.webp 540w, slike/9.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Soft Petals" >
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Soft Petals</h2>
+          <p>Nežne cvetne note ruže i božura stapaju se sa kremastim mošusom, stvarajući nežan, romantičan i sofisticiran miris.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — kruška, ružičasti biber, bergamot</p>
+            <p><strong>Srednje note</strong> — ruža, božur, frezija</p>
+            <p><strong>Bazne note</strong> — beli mošus, sandalovina, vanila</p>
+          </details>
+        </div>
+      </article>
+      <article id="morning-breeze" class="parfem" data-slika="8">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Morning Breeze">
+          <img src="slike/8-m.webp" srcset="slike/8-m.webp 540w, slike/8.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Morning Breeze" >
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Morning Breeze</h2>
+          <p>Lagane i čiste note zelenog čaja i svežeg cveća podsećaju na prolećno jutro, donoseći osećaj svežine, lakoće i prirodne elegancije.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — zelena jabuka, limun, menta</p>
+            <p><strong>Srednje note</strong> — zeleni čaj, jasmin, đurđevak</p>
+            <p><strong>Bazne note</strong> — beli mošus, kedar, vetiver</p>
+          </details>
+        </div>
+      </article>
+      <article id="shea-veil" class="parfem" data-slika="10">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Shea Veil">
+          <img src="slike/10-m.webp" srcset="slike/10-m.webp 540w, slike/10.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Shea Veil" loading="lazy">
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Shea Veil</h2>
+          <p>Kremaste note ši putera i nežnog badema stapaju se sa belim mošusom, stvarajući topao, mekan i umirujući miris koji odiše prirodnom elegancijom.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — badem, bergamot</p>
+            <p><strong>Srednje note</strong> — ši puter, cvet pamuka</p>
+            <p><strong>Bazne note</strong> — beli mošus, vanila, sandalovina</p>
+          </details>
+        </div>
+      </article>
+      <article id="eucalyptus-mist" class="parfem" data-slika="11">
+        <button class="fotografija" aria-label="Otvori fotografiju parfema Eucalyptus Mist">
+          <img src="slike/11-m.webp" srcset="slike/11-m.webp 540w, slike/11.webp 1000w" sizes="(max-width:640px) 95vw, (max-width:950px) 45vw, 370px" alt="Eucalyptus Mist" loading="lazy">
+          <span class="okruglo"><svg class="ico i-zoom" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></span>
+        </button>
+        <div class="tekst"><h2>Eucalyptus Mist</h2>
+          <p>Osvežavajuće note eukaliptusa i zelenog bilja donose osećaj čistoće i lakoće, dok nežne drvenaste note ostavljaju prirodan i diskretan trag.</p>
+          <details><summary>Mirisne note <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p><strong>Gornje note</strong> — eukaliptus, menta, limun</p>
+            <p><strong>Srednje note</strong> — zeleni čaj, žalfija, ruzmarin</p>
+            <p><strong>Bazne note</strong> — kedar, beli mošus, vetiver</p>
+          </details>
+        </div>
+      </article>
+    </div>
+    <a class="dugme" href="vecernja.html">Večernja kolekcija <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+  </section>
+  <dialog id="galerija" aria-label="Galerija parfema">
+    <div class="traka"><span id="ime"></span><button data-close aria-label="Zatvori galeriju"><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+    <div class="prikaz"><img id="velika" alt=""></div>
+    <div class="strelice">
+      <button data-korak="-1" aria-label="Prethodni parfem"><svg class="ico i-back" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6 6-6-6 6-6"/></svg></button>
+      <span id="broj" aria-live="polite"></span>
+      <button data-korak="1" aria-label="Sledeći parfem"><svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+      <a class="vise" href="kviz.html">Uradi kviz <svg class="ico i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </dialog>
+</main>
+<footer>
+  <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+  <nav aria-label="Dno strane"><a href="dnevna.html" aria-current="page">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html">Kontakt</a></nav>
+  <p>Svaki miris priča priču.</p>
+</footer>
+<audio id="muzika" src="mediji/ritam.m4a" preload="none" loop></audio>
+<div id="poruka" role="status"></div>
 
-<body>
-    <header><a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
-        <nav><a href="index.html">Početna</a><a href="o-nama.html">O nama</a><a href="dnevna.html" class="aktivna"
-                aria-current="page">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a
-                href="kontakt.html">Kontakt</a></nav>
-    </header>
-    <main>
-        <section class="naslov dnevna">
-            <p class="oznaka">THE SCENT LAB</p>
-            <h1>Dnevna kolekcija</h1>
-        </section>
-        <section class="sekcija">
-            
-            
-            <div class="parfemi parfemi-dnevni">
-
-                <article class="parfem">
-                    <img class="fotografija" src="slike/12.png" alt="Citrus Bloom">
-                    <h3>Citrus Bloom</h3>
-
-                    <p>Osvežavajući spoj citrusnih nota i nežnog cveća pruža mirisu
-                        vedar, energičan i elegantan karakter, idealan za početak dana.</p>
-
-                    <p><strong>Gornje note</strong> — bergamot, limun, mandarina</p>
-                    <p><strong>Srednje note</strong> — cvet narandže, jasmin, neroli</p>
-                    <p><strong>Bazne note</strong> — beli mošus, kedar, amber</p>
-                </article>
-
-                <article class="parfem">
-                    <img class="fotografija" src="slike/9.png" alt="Soft Petals">
-                    <h3>Soft Petals</h3>
-
-                    <p>Nežne cvetne note ruže i božura stapaju se sa kremastim
-                        mošusom, stvarajući nežan, romantičan i sofisticiran miris.</p>
-
-                    <p><strong>Gornje note</strong> — kruška, ružičasti biber, bergamot</p>
-                    <p><strong>Srednje note</strong> — ruža, božur, frezija</p>
-                    <p><strong>Bazne note</strong> — beli mošus, sandalovina, vanila</p>
-                </article>
-
-                <article class="parfem">
-                    <img class="fotografija" src="slike/8.png" alt="Morning Breeze">
-                    <h3>Morning Breeze</h3>
-
-                    <p>Lagane i čiste note zelenog čaja i svežeg cveća podsećaju
-                        na prolećno jutro, donoseći osećaj svežine,
-                        lakoće i prirodne elegancije.</p>
-
-                    <p><strong>Gornje note</strong> — zelena jabuka, limun, menta</p>
-                    <p><strong>Srednje note</strong> — zeleni čaj, jasmin, đurđevak</p>
-                    <p><strong>Bazne note</strong> — beli mošus, kedar, vetiver</p>
-                </article>
-
-                <article class="parfem">
-                    <img class="fotografija" src="slike/10.jpg" alt="Shea Veil">
-                    <h3>Shea Veil</h3>
-
-                    <p>Kremaste note ši putera i nežnog badema stapaju se sa
-                        belim mošusom, stvarajući topao, mekan i umirujući miris
-                        koji odiše prirodnom elegancijom.</p>
-
-                    <p><strong>Gornje note</strong> — badem, bergamot</p>
-                    <p><strong>Srednje note</strong> — ši puter, cvet pamuka</p>
-                    <p><strong>Bazne note</strong> — beli mošus, vanila, sandalovina</p>
-                </article>
-
-                <article class="parfem">
-                    <img class="fotografija" src="slike/11.jpg" alt="Eucalyptus Mist">
-                    <h3>Eucalyptus Mist</h3>
-
-                    <p>Osvežavajuće note eukaliptusa i zelenog bilja donose
-                        osećaj čistoće i lakoće, dok nežne drvenaste note
-                        ostavljaju prirodan i diskretan trag.</p>
-
-                    <p><strong>Gornje note</strong> — eukaliptus, menta, limun</p>
-                    <p><strong>Srednje note</strong> — zeleni čaj, žalfija, ruzmarin</p>
-                    <p><strong>Bazne note</strong> — kedar, beli mošus, vetiver</p>
-                </article>
-
-            </div>
-
-
-            <p class="napomena">Otkrijte miris koji odgovara vašem raspoloženju.</p>
-        </section>
-    </main>
-    <footer>
-        <p>THE SCENT LAB · Svaki miris priča priču.</p><a href="kontakt.html">Kontakt</a>
-    </footer>
 </body>
-
 </html>

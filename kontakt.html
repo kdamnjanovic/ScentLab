@@ -1,38 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr-Latn">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kontakt | The Scent Lab</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | The Scent Lab</title>
+  <meta name="description" content="Kontakt i radno vreme parfimerije The Scent Lab.">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/sajt.js"></script>
 </head>
+<body class="strana-kontakt">
+<a class="preskoci" href="#sadrzaj">Pređite na sadržaj</a>
+<header>
+  <div class="zaglavlje">
+    <button class="meni" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobilni"><svg class="ico i-menu" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h15"/></svg><svg class="ico i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <nav class="levo" aria-label="Kolekcije i kviz">
+      <a href="index.html">Početna</a>
+      <details class="izbor"><summary>Kolekcije <svg class="ico i-chev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><div><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a></div></details>
+      <a href="kviz.html">Mirisni kviz</a>
+    </nav>
+    <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+    <div class="desno">
+      <nav aria-label="Informacije"><a href="o-nama.html">O nama</a><a href="kontakt.html" aria-current="page">Kontakt</a></nav>
+      <button class="zvuk" aria-label="Muzika u pozadini" title="Uključi muziku" aria-pressed="false">
+        <span class="talas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Zvuk</span>
+      </button>
+    </div>
+  </div>
+  <nav id="mobilni" aria-label="Glavni meni" hidden><a href="index.html">Početna</a><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html" aria-current="page">Kontakt</a></nav>
+</header>
+<main id="sadrzaj">
+  <section class="prica">
+    <div>
+      <p class="oznaka">Kontakt</p><h1>Javite <em>nam se</em></h1>
+      <p>Za sva pitanja o parfemima i kolekcijama pozovite nas, pišite nam ili posetite parfimeriju.</p>
+      <address>
+        <a href="mailto:thescentlab@gmail.com"><svg class="ico i-mail" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>thescentlab@gmail.com</a>
+        <a href="tel:0651111234"><svg class="ico i-tel" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H4Q2 3 3 8c1.2 7 6 12 13 13q5 1 5-1v-5l-5-2-3 3q-4-2-5-5l3-3Z"/></svg>065 111 1234</a>
+        <span><svg class="ico i-location" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S4 15 4 9a8 8 0 1 1 16 0c0 6-8 13-8 13Z"/><circle cx="12" cy="9" r="2.6"/></svg>Bulevar umetnosti 4</span>
+        <span><svg class="ico i-time" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="M12 6v6l4 2"/></svg>Pon–sub, 09–21 h</span>
+      </address>
+    </div>
+    <div class="dekor"><img src="slike/dan.webp" alt="Parfem Citrus Bloom sa svežim citrusima"></div>
+  </section>
+</main>
+<footer>
+  <a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
+  <nav aria-label="Dno strane"><a href="dnevna.html">Dnevna kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kviz.html">Mirisni kviz</a><a href="o-nama.html">O nama</a><a href="kontakt.html" aria-current="page">Kontakt</a></nav>
+  <p>Svaki miris priča priču.</p>
+</footer>
+<audio id="muzika" src="mediji/ritam.m4a" preload="none" loop></audio>
+<div id="poruka" role="status"></div>
 
-<body>
-    <header><a class="logo" href="index.html">THE SCENT LAB<span>PARFIMERIJA</span></a>
-        <nav><a href="index.html">Početna</a><a href="o-nama.html">O nama</a><a href="dnevna.html">Dnevna
-                kolekcija</a><a href="vecernja.html">Večernja kolekcija</a><a href="kontakt.html" class="aktivna"
-                aria-current="page">Kontakt</a></nav>
-    </header>
-    <main>
-        <section class="naslov">
-            <p class="oznaka">JAVITE NAM SE</p>
-            <h1>Kontakt</h1>
-        </section>
-        <section class="sekcija uska">
-            <h2>Tu smo za vaša pitanja</h2>
-            <p>Za informacije o kolekcijama i parfemima možete nas kontaktirati putem sledećih podataka.</p>
-            <div class="kontakt">
-                <p><strong>E-mail:</strong> thescentlab@gmail.com</p>
-                <p><strong>Telefon:</strong> 065 111 1234</p>
-                <p><strong>Adresa:</strong> Bulevar umetnosti 4</p>
-                <p><strong>Radno vreme:</strong> Pon–Sub, 09–21h</p>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>THE SCENT LAB · Svaki miris priča priču.</p><a href="kontakt.html">Kontakt</a>
-    </footer>
 </body>
-
 </html>
